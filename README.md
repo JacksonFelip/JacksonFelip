@@ -47,7 +47,7 @@ Acredito que uma boa automação deve ser **invisível para o usuário** e **val
 ## 💼 Experiência em Destaque
 
 **Desenvolvedor RPA**  
-**JGS Corretores de Seguros** · Maio 2024 – Atual
+**JGS Corretores de Seguros** · Agosto 2026 – Atual
 
 - Desenvolvimento e implantação de soluções RPA com **UiPath** no sistema **Quiver**
 - Automação de processos críticos: emissão de apólices, endossos e faturas
